@@ -148,6 +148,7 @@ In this repository I'M uploading my dsa preparation codes
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Lakshya1003/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Lakshya1003/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Lakshya1003/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2390-removing-stars-from-a-string](https://github.com/Lakshya0903/DSA/tree/master/2390-removing-stars-from-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Lakshya1003/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Lakshya1003/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Lakshya0903/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -427,6 +428,7 @@ In this repository I'M uploading my dsa preparation codes
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Lakshya1003/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Lakshya1003/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/Lakshya0903/DSA/tree/master/2104-sum-of-subarray-ranges) |
+| [2390-removing-stars-from-a-string](https://github.com/Lakshya0903/DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -452,6 +454,7 @@ In this repository I'M uploading my dsa preparation codes
 | [0059-spiral-matrix-ii](https://github.com/Lakshya1003/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0735-asteroid-collision](https://github.com/Lakshya1003/DSA/tree/master/0735-asteroid-collision) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Lakshya1003/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2390-removing-stars-from-a-string](https://github.com/Lakshya0903/DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Binary Lifting
 |  |
 | ------- |
