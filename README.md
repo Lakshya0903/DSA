@@ -267,6 +267,7 @@ In this repository I'M uploading my dsa preparation codes
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Lakshya1003/DSA/tree/master/0062-unique-paths) |
+| [0319-bulb-switcher](https://github.com/Lakshya0903/DSA/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/Lakshya1003/DSA/tree/master/0836-rectangle-overlap) |
 | [0973-k-closest-points-to-origin](https://github.com/Lakshya1003/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Lakshya1003/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -511,4 +512,8 @@ In this repository I'M uploading my dsa preparation codes
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Lakshya1003/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Lakshya0903/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
