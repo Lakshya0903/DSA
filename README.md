@@ -155,6 +155,7 @@ In this repository I'M uploading my dsa preparation codes
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Lakshya1003/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Lakshya1003/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Lakshya0903/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Lakshya0903/DSA/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Lakshya0903/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -278,6 +279,7 @@ In this repository I'M uploading my dsa preparation codes
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Lakshya1003/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Lakshya1003/DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Lakshya1003/DSA/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Lakshya0903/DSA/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -460,6 +462,7 @@ In this repository I'M uploading my dsa preparation codes
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Lakshya1003/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Lakshya0903/DSA/tree/master/2390-removing-stars-from-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Lakshya0903/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Lakshya0903/DSA/tree/master/3894-traffic-signal-color) |
 ## Binary Lifting
 |  |
 | ------- |
